@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Mapa dos Concursos - A preparação definitiva para sua aprovação. Aulas gratuitas de Direito Constitucional, Administrativo, Auditoria e muito mais. Metodologia aprovada por milhares de concurseiros.">
+    <meta name="keywords" content="concurso público, aprovação, direito constitucional, auditoria, INTOSAI, IIA, mapa dos concursos, videoaulas, preparação para concurso">
+    <meta name="author" content="Mapa dos Concursos">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <meta property="og:title" content="Mapa dos Concursos | Aprovação Mais Fácil em Concurso">
+    <meta property="og:description" content="Metodologia exclusiva para sua aprovação. Aulas gratuitas com os temas que mais caem em concursos públicos.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://seuusuario.github.io/mapadosconcursos">
+    <meta property="og:image" content="https://img.youtube.com/vi/BiArMx2sMk0/maxresdefault.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Mapa dos Concursos | Aprovação Mais Fácil em Concurso Público</title>
+    
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗺️</text></svg>">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f0f4ff 0%, #e6e9f0 100%);
+            color: #1a2c3e;
+            line-height: 1.5;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #0b2b3b 0%, #1a4a5f 50%, #0f2c38 100%);
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "🗺️";
+            font-size: 280px;
+            position: absolute;
+            opacity: 0.08;
+            bottom: -40px;
+            right: -40px;
+            transform: rotate(15deg);
+            pointer-events: none;
+        }
+
+        .hero h1 {
+            font-size: 3.2em;
+            margin-bottom: 15px;
+            animation: fadeInUp 0.8s ease;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .hero .tagline {
+            font-size: 1.4em;
+            margin-bottom: 25px;
+            opacity: 0.95;
+            animation: fadeInUp 0.8s ease 0.1s backwards;
+        }
+
+        .hero .badge {
+            display: inline-block;
+            background: #ffb347;
+            color: #1a2c3e;
+            padding: 8px 20px;
+            border-radius: 40px;
+            font-weight: bold;
+            margin-top: 15px;
+            animation: pulse 2s infinite;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .videos-section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2em;
+            margin-bottom: 20px;
+            color: #0b2b3b;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #4a627a;
+            margin-bottom: 50px;
+            font-size: 1.1em;
+        }
+
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 35px;
+        }
+
+        .video-card {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            animation: slideIn 0.5s ease;
+        }
+
+        .video-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .video-info {
+            padding: 20px;
+        }
+
+        .video-info h3 {
+            font-size: 1.2em;
+            margin-bottom: 10px;
+            color: #1a4a5f;
+        }
+
+        .video-info p {
+            color: #5a6e7c;
+            font-size: 0.9em;
+        }
+
+        .channel-section {
+            background: linear-gradient(135deg, #1e3c2c 0%, #2a5a3a 100%);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .channel-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: #ff0000;
+            color: white;
+            padding: 14px 40px;
+            font-size: 1.2em;
+            font-weight: bold;
+            border-radius: 50px;
+            text-decoration: none;
+            margin: 20px 10px 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .channel-button:hover {
+            background: #cc0000;
+            transform: scale(1.03);
+        }
+
+        .pix-section {
+            background: #fef5e8;
+            border-radius: 32px;
+            padding: 40px;
+            text-align: center;
+            margin: 40px 0;
+            border: 1px solid #ffe0b5;
+        }
+
+        .pix-key {
+            background: white;
+            display: inline-block;
+            padding: 15px 30px;
+            border-radius: 60px;
+            font-family: monospace;
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #1a4a5f;
+            border: 2px dashed #ffb347;
+            margin: 20px 0;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .pix-key:hover {
+            background: #fff4e6;
+            transform: scale(1.02);
+        }
+
+        .copy-feedback {
+            color: #2e7d32;
+            font-size: 0.9em;
+            margin-top: 8px;
+        }
+
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            margin: 60px 0;
+            text-align: center;
+        }
+
+        .benefit-item {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .benefit-icon {
+            font-size: 2.5em;
+            margin-bottom: 12px;
+        }
+
+        footer {
+            background: #0b2b3b;
+            color: #9aaebf;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+
+        .btn-secondary {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            padding: 10px 24px;
+            border-radius: 40px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+            transition: 0.2s;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2em; }
+            .hero .tagline { font-size: 1.1em; }
+            .section-title { font-size: 1.8em; }
+            .videos-grid { grid-template-columns: 1fr; }
+            .pix-section { padding: 25px; }
+            .pix-key { font-size: 0.9em; word-break: break-all; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <div class="container">
+        <h1>🗺️ Mapa dos Concursos</h1>
+        <div class="tagline">Aprovação Mais Fácil em Concurso Público</div>
+        <div class="badge">⚡ Metodologia Aprovada | +10.000 Alunos</div>
+        <a href="#videos" class="btn-secondary" style="margin-top: 35px;">▶️ ASSISTIR AULAS GRATUITAS</a>
+    </div>
+</div>
+
+<div class="container" id="videos">
+    <div class="videos-section">
+        <h2 class="section-title">📚 Aulas que Mais Caem em Concursos</h2>
+        <p class="section-subtitle">Conteúdo direto ao ponto, sem enrolação. Foco na sua aprovação!</p>
+
+        <div class="videos-grid">
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/BiArMx2sMk0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <div class="video-info">
+                    <h3>🚨 INTOSAI + Auditoria Governamental — O que MAIS CAI em concursos!</h3>
+                    <p>Tribunais de Contas, Controladorias e áreas de fiscalização. Assunto quente para sua prova!</p>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/DpWzBxY4m1A" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <div class="video-info">
+                    <h3>⚖️ Direito Constitucional para Concurso - Administração Pública</h3>
+                    <p>Base para qualquer concurso público. Princípios, organização e poderes.</p>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/sJYCQBInrAU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <div class="video-info">
+                    <h3>📊 Auditoria Governamental e Práticas do IIA (Resumo para Concursos)</h3>
+                    <p>Normas internacionais de auditoria. O que você precisa saber para gabaritar.</p>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/LuR6pCdeIII" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <div class="video-info">
+                    <h3>🎯 Tema essencial para carreiras fiscais e tribunais</h3>
+                    <p>Aula completa com os pontos mais cobrados pelas bancas.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="channel-section">
+    <div class="container">
+        <h2 style="font-size: 2em;">📺 Mais conteúdo gratuito no YouTube</h2>
+        <p style="margin: 15px 0;">Inscreva-se no canal e ative o sininho para não perder nenhuma aula nova!</p>
+        <a href="https://www.youtube.com/@mapadoslivros" target="_blank" rel="noopener" class="channel-button">
+            🔴 INSCREVA-SE NO CANAL
+        </a>
+        <p style="margin-top: 15px; font-size: 0.9em;">✅ Aulas semanais | ✅ Materiais exclusivos | ✅ Simulados</p>
+    </div>
+</div>
+
+<div class="container">
+    <div class="pix-section">
+        <h3>🤝 Colabore com o Canal</h3>
+        <p>Seu apoio nos ajuda a produzir ainda mais conteúdo gratuito e de qualidade para sua aprovação.</p>
+        <div class="pix-key" id="pixKey" onclick="copiarPix()">
+            📋 imparavelbrasil1@gmail.com
+        </div>
+        <p style="font-size: 0.8rem; color: #5a6e7c;">Clique no PIX acima para copiar a chave</p>
+        <div id="copyMsg" class="copy-feedback"></div>
+        <p style="margin-top: 20px;">Qualquer valor é bem-vindo e faz toda a diferença! 🙏</p>
+    </div>
+
+    <div class="benefits">
+        <div class="benefit-item">
+            <div class="benefit-icon">🎯</div>
+            <h3>Foco no Edital</h3>
+            <p>Conteúdo selecionado com base nos últimos editais</p>
+        </div>
+        <div class="benefit-item">
+            <div class="benefit-icon">⚡</div>
+            <h3>Aulas Diretas</h3>
+            <p>Sem enrolação, apenas o que realmente importa</p>
+        </div>
+        <div class="benefit-item">
+            <div class="benefit-icon">📈</div>
+            <h3>+10.000 Aprovados</h3>
+            <p>Metodologia validada por concurseiros de todo Brasil</p>
+        </div>
+        <div class="benefit-item">
+            <div class="benefit-icon">🆓</div>
+            <h3>100% Gratuito</h3>
+            <p>Materiais e aulas sem custo para você</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <p>🗺️ <strong>Mapa dos Concursos</strong> | Aprovação Mais Fácil em Concurso Público</p>
+        <p style="margin: 10px 0 0;">© 2026 - Conteúdo gratuito para sua aprovação. Compartilhe com quem também busca uma vaga!</p>
+    </div>
+</footer>
+
+<script>
+    function copiarPix() {
+        const pix = "imparavelbrasil1@gmail.com";
+        navigator.clipboard.writeText(pix).then(() => {
+            const msg = document.getElementById("copyMsg");
+            msg.textContent = "✅ Chave PIX copiada! Obrigado por colaborar.";
+            msg.style.color = "#2e7d32";
+            setTimeout(() => { msg.textContent = ""; }, 3000);
+        }).catch(() => {
+            const msg = document.getElementById("copyMsg");
+            msg.textContent = "❌ Clique manualmente e copie a chave.";
+            msg.style.color = "#c62828";
+            setTimeout(() => { msg.textContent = ""; }, 2000);
+        });
+    }
+</script>
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Mapa dos Concursos",
+    "url": "https://seuusuario.github.io/mapadosconcursos",
+    "description": "Canal educativo com aulas gratuitas para concursos públicos. Foco em Direito Constitucional, Administrativo e Auditoria.",
+    "sameAs": "https://www.youtube.com/@mapadoslivros",
+    "provider": {
+        "@type": "Person",
+        "name": "Mapa dos Concursos"
+    }
+}
+</script>
+</body>
+</html>
